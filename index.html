@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextBuy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>NextBuy</h1>
+    <nav>
+        <button class="nav-btn" onclick="showSection('girls')">Girls</button>
+        <button class="nav-btn" onclick="showSection('boys')">Boys</button>
+        <button class="nav-btn" onclick="showSection('women')">Women</button>
+        <button class="nav-btn" onclick="openLogin()">Login/Register</button>
+        <button class="nav-btn" onclick="toggleCart()">Cart 🛒</button>
+    </nav>
+</header>
+<footer>
+    <p>Contact: +91 9514701296 | ragulravi24015@gmail.com</p>
+    <p>&copy; 2026 NextBuy</p>
+</footer>
+
+<!-- LOGIN/REGISTER MODAL -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeLogin()">&times;</span>
+        <h2>Login/Register</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button class="btn" onclick="login()">Login</button>
+        <button class="btn" onclick="register()">Register</button>
+    </div>
+</div>
+
+<!-- PRODUCT SECTIONS -->
+<div id="sections">
+
+    <!-- Girls Section -->
+    <section id="girls" class="product-section">
+        <h2>Girls Section</h2>
+        <div class="products-grid">
+            <!-- 10 products -->
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download 1.jpg" alt="">
+                <h3>Girls Product 1</h3>
+                <p>₹500</p>
+                <button class="btn" onclick="addToCart('Girls Product 1',500)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download 2.jpg" alt="">
+                <h3>Girls Product 2</h3>
+                <p>₹600</p>
+                <button class="btn" onclick="addToCart('Girls Product 2',600)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download3.jpg" alt="">
+                <h3>Girls Product 3</h3>
+                <p>₹700</p>
+                <button class="btn" onclick="addToCart('Girls Product 3',700)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download4.jpg" alt="">
+                <h3>Girls Product 4</h3>
+                <p>₹800</p>
+                <button class="btn" onclick="addToCart('Girls Product 4',800)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download5.jpg" alt="">
+                <h3>Girls Product 5</h3>
+                <p>₹900</p>
+                <button class="btn" onclick="addToCart('Girls Product 5',900)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download6.jpg" alt="">
+                <h3>Girls Product 6</h3>
+                <p>₹1000</p>
+                <button class="btn" onclick="addToCart('Girls Product 6',1000)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download7.jpg" alt="">
+                <h3>Girls Product 7</h3>
+                <p>₹1100</p>
+                <button class="btn" onclick="addToCart('Girls Product 7',1100)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download8.jpg" alt="">
+                <h3>Girls Product 8</h3>
+                <p>₹1200</p>
+                <button class="btn" onclick="addToCart('Girls Product 8',1200)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download9.jpg" alt="">
+                <h3>Girls Product 9</h3>
+                <p>₹1300</p>
+                <button class="btn" onclick="addToCart('Girls Product 9',1300)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download10.jpg" alt="">
+                <h3>Girls Product 10</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+             <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download11.jpg" alt="">
+                <h3>Girls Product 11</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download12.jpg" alt="">
+                <h3>Girls Product 12</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download13.jpg" alt="">
+                <h3>Girls Product 13</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\download14.jpg" alt="">
+                <h3>Girls Product 14</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similarly add Boys, Women, Men, Kids, Pets, Electronics, Home Appliances with class="products-grid" -->
+
+</div>
+<div id="sections">
+
+    <!-- Girls Section -->
+    <section id="boys" class="product-section">
+        <h2>Boys Section</h2>
+        <div class="products-grid">
+            <!-- 10 products -->
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping1.webp" alt="">
+                <h3>Girls Product 1</h3>
+                <p>₹500</p>
+                <button class="btn" onclick="addToCart('Girls Product 1',500)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping2.webp" alt="">
+                <h3>Girls Product 2</h3>
+                <p>₹600</p>
+                <button class="btn" onclick="addToCart('Girls Product 2',600)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping3.webp" alt="">
+                <h3>Girls Product 3</h3>
+                <p>₹700</p>
+                <button class="btn" onclick="addToCart('Girls Product 3',700)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping4.webp" alt="">
+                <h3>Girls Product 4</h3>
+                <p>₹800</p>
+                <button class="btn" onclick="addToCart('Girls Product 4',800)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\s5.jpg" alt="">
+                <h3>Girls Product 5</h3>
+                <p>₹900</p>
+                <button class="btn" onclick="addToCart('Girls Product 5',900)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping6.webp" alt="">
+                <h3>Girls Product 6</h3>
+                <p>₹1000</p>
+                <button class="btn" onclick="addToCart('Girls Product 6',1000)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping7.webp" alt="">
+                <h3>Girls Product 7</h3>
+                <p>₹1100</p>
+                <button class="btn" onclick="addToCart('Girls Product 7',1100)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping8.webp" alt="">
+                <h3>Girls Product 8</h3>
+                <p>₹1200</p>
+                <button class="btn" onclick="addToCart('Girls Product 8',1200)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping9.webp" alt="">
+                <h3>Girls Product 9</h3>
+                <p>₹1300</p>
+                <button class="btn" onclick="addToCart('Girls Product 9',1300)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping10.webp" alt="">
+                <h3>Girls Product 10</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+             <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\s11.jpg" alt="">
+                <h3>Girls Product 11</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\s12.jpg" alt="">
+                <h3>Girls Product 12</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\s13.jpg" alt="">
+                <h3>Girls Product 13</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\s14.jpg" alt="">
+                <h3>Girls Product 14</h3>
+                <p>₹1400</p>
+                <button class="btn" onclick="addToCart('Girls Product 10',1400)">Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similarly add Boys, Women, Men, Kids, Pets, Electronics, Home Appliances with class="products-grid" -->
+
+</div>
+<div id="sections">
+
+    <!-- Girls Section -->
+    <section id="women" class="product-section">
+        <h2>Women Section</h2>
+        <div class="products-grid">
+            <!-- 10 products -->
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\w1.jpg" alt="">
+                <h3>Girls Product 1</h3>
+                <p>₹500</p>
+                <button class="btn" onclick="addToCart('Girls Product 1',500)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\w3.jpg" alt="">
+                <h3>Girls Product 2</h3>
+                <p>₹600</p>
+                <button class="btn" onclick="addToCart('Girls Product 2',600)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\w4.jpg" alt="">
+                <h3>Girls Product 3</h3>
+                <p>₹700</p>
+                <button class="btn" onclick="addToCart('Girls Product 3',700)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\w5.jpg" alt="">
+                <h3>Girls Product 4</h3>
+                <p>₹800</p>
+                <button class="btn" onclick="addToCart('Girls Product 4',800)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\w6.jpg" alt="">
+                <h3>Girls Product 5</h3>
+                <p>₹900</p>
+                <button class="btn" onclick="addToCart('Girls Product 5',900)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\w7.jpg" alt="">
+                <h3>Girls Product 6</h3>
+                <p>₹1000</p>
+                <button class="btn" onclick="addToCart('Girls Product 6',1000)">Buy</button>
+            </div>
+            <div class="product">
+                <img src="c:\Users\Rahul R\Downloads\shopping7.webp" alt="">
+                <h3>Girls Product 7</h3>
+                <p>₹1100</p>
+                <button class="btn" onclick="addToCart('Girls Product 7',1100)">Buy</button>
+            </div>
+        </div>
+
+
+<!-- CART -->
+<div id="cart">
+    <h3>Shopping Cart</h3>
+    <div id="cart-items"></div>
+    <div class="payment-options">
+        <label><input type="radio" name="payment" value="upi" checked> UPI</label>
+        <label><input type="radio" name="payment" value="cod"> COD</label>
+        <label><input type="radio" name="payment" value="emi"> EMI</label>
+    </div>
+    <div>
+        <textarea id="address" placeholder="Enter delivery address"></textarea>
+    </div>
+    <button class="btn" onclick="checkout()">Checkout</button>
+</div>
+
+<footer>
+    <p>Contact: +91 9514701296 | ragulravi24015@gmail.com</p>
+    <p>&copy; 2026 Lavender Shop</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
